@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "terminal": {},
     "show_edit_predictions": true,
     "edit_predictions": {
         "allow_data_collection": "no"
@@ -86,7 +87,8 @@
     "ui_font_size": 16,
     "show_whitespaces": "trailing",
     "buffer_font_size": 16,
-    "buffer_font_family": "HackGen Console NF",
+    "buffer_font_family": "HackGen Console",
+    "buffer_font_fallbacks": ["Symbols Nerd Font Mono"],
     "soft_wrap": "none",
     "theme": {
         "mode": "system",
