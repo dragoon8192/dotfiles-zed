@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "git_graph": {
+        "date_style": "relative"
+    },
     "show_edit_predictions": true,
     "edit_predictions": {
         "allow_data_collection": "no"
@@ -53,6 +56,11 @@
         }
     ],
     "agent": {
+        "commit_message_model": {
+            "provider": "google",
+            "model": "gemini-3.8-flash",
+            "enable_thinking": false
+        },
         "auto_compact": {
             "threshold": "90%"
         },
