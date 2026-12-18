@@ -132,21 +132,6 @@
         },
         "rust-analyzer": {
             "initialization_options": {
-                "check": {
-                    // "features": ["ssr"]
-                },
-                // leptos
-                "rustfmt": {
-                    "overrideCommand": ["leptosfmt", "--stdin", "--rustfmt"]
-                },
-                "procMacro": {
-                    "ignored": {
-                        "leptos": [
-                            // "component",
-                            "server"
-                        ]
-                    }
-                }
             }
         },
         "json-language-server": {
