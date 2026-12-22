@@ -41,7 +41,7 @@
     },
     // ## menu
     {
-        "context": "menu && !editing",
+        "context": "menu && !editing &&!search",
         "bindings": {
             "l": null,
             "d": null,
@@ -386,7 +386,7 @@
     },
     {
         // netrw compatibility
-        "context": "ProjectPanel && !editing",
+        "context": "ProjectPanel && !editing && !search",
         "bindings": {
             ":": "command_palette::Toggle",
             // ## New
