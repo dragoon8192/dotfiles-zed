@@ -114,7 +114,7 @@
             "formatter": "language_server",
             "format_on_save": "on"
         },
-        "JSON": { "tab_size": 2, "format_on_save": "off" },
+        "JSON": { "tab_size": 2, "format_on_save": "on" },
         "JavaScript": { "tab_size": 2, "formatter": "language_server" },
         "YAML": { "tab_size": 2, "formatter": "language_server" },
         "Nix": {
