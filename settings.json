@@ -141,7 +141,17 @@
         },
         "rust-analyzer": {
             "initialization_options": {
-                "check": {}
+                "check": {
+                    "command": "clippy"
+                },
+                "imports": {
+                    "granularity": {
+                        "group": "crate"
+                    },
+                    "group": {
+                        "enable": true
+                    }
+                }
             }
         },
         "json-language-server": {
