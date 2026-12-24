@@ -111,6 +111,12 @@
     },
     "file_types": { "Dockerfile": ["Dockerfile", "Dockerfile.*"] },
     "languages": {
+        "Markdown-Inline": {
+            "tab_size": 2
+        },
+        "Markdown": {
+            "tab_size": 2
+        },
         "Rust": {
             "language_servers": ["rust-analyzer"],
             "formatter": "language_server",
