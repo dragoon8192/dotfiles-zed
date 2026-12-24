@@ -231,21 +231,24 @@
 
     // # Language Server
     //
-    // | Default   | Custom    | Action                           |
-    // | :-------- | :-------- | :------------------------------- |
-    // |           | `space ]` | `editor::GoToDiagnostic`         |
-    // |           | `space [` | `editor::GoToPreviousDiagnostic` |
-    // |           | `space d` | `editor::GoToDefinition`         |
-    // |           | `space a` | `editor::ToggleCodeActions`      |
-    // |           | `space h` | `editor::Hobar`                  |
+    // | Default   | Custom    | Alternate | Action                           |
+    // | :-------- | :-------- | :-------- | :------------------------------- |
+    // |           | `space ]` | `ctrl-n`  | `editor::GoToDiagnostic`         |
+    // |           | `space [` | `ctrl-N`  | `editor::GoToPreviousDiagnostic` |
+    // |           | `space d` |           | `editor::GoToDefinition`         |
+    // |           | `space a` | `ctrl-a`  | `editor::ToggleCodeActions`      |
+    // |           | `space h` |           | `editor::Hobar`                  |
     //
     {
         "context": "vim_mode == normal",
         "bindings": {
             "space ]": "editor::GoToDiagnostic",
+            "ctrl-n": "editor::GoToDiagnostic",
             "space [": "editor::GoToPreviousDiagnostic",
+            "ctrl-shift-n": "editor::GoToPreviousDiagnostic",
             "space d": "editor::GoToDefinition",
             "space a": "editor::ToggleCodeActions",
+            "ctrl-a": "editor::ToggleCodeActions",
             "space h": "editor::Hover"
         }
     },
