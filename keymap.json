@@ -444,13 +444,20 @@
             ]
         }
     },
+    // # Disablement
     // # AcpThread
     {
         "context": "AcpThread || AcpThread > Editor",
         "bindings": {
-            // ## Disablement
             "ctrl-i": null,
             "shift-tab": null
+        }
+    },
+    // # Replace
+    {
+        "context": "Editor && mode == full",
+        "bindings": {
+            "ctrl-h": null
         }
     }
 ]
