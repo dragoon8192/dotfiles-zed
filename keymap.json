@@ -56,7 +56,7 @@
         "context": "GitPanel && ChangesList && !GitBranchSelector && !GitRepositorySelector",
         "bindings": {
             "d": "git_panel::CollapseSelectedEntry",
-            "n": "git_panel::ExpandSelectedEntry",
+            "n": "git_panel::ExpandSelectedEntry"
         }
     },
     // ### ProjectPanel
@@ -155,10 +155,9 @@
         "context": "vim_mode == visual",
         "bindings": {
             "g c": null,
-            "space c": "vim::ToggleComments",
+            "space c": "vim::ToggleComments"
         }
     },
-
 
     // # Completions
     //
@@ -202,6 +201,7 @@
     // | `shift-s` | `git::StageAll`           |
     // | `shift-u` | `git::UnstageAll`         |
     // | `c`       | `git::ExpandCommitEditor` |
+    // | `a`       | `git::Amend` |
     //
     {
         "context": "vim_mode == normal",
@@ -216,6 +216,8 @@
             "ctrl-g ctrl-shift-u": "git::UnstageAll",
             "ctrl-g c": "git::ExpandCommitEditor",
             "ctrl-g ctrl-c": "git::ExpandCommitEditor",
+            "ctrl-g a": "git::Amend",
+            "ctrl-g ctrl-a": "git::Amend"
         }
     },
     // ## CommitEditor
@@ -295,7 +297,7 @@
             "ctrl-w n": "workspace::ActivatePaneRight",
             "ctrl-w ctrl-n": "workspace::ActivatePaneRight",
             "ctrl-w q": "pane::CloseActiveItem",
-            "ctrl-w ctrl-q": "pane::CloseActiveItem",
+            "ctrl-w ctrl-q": "pane::CloseActiveItem"
         }
     },
 
@@ -327,7 +329,7 @@
 
             "shift-z shift-q": null,
             "ctrl-t q": "pane::CloseActiveItem",
-            "ctrl-t ctrl-q": "pane::CloseActiveItem",
+            "ctrl-t ctrl-q": "pane::CloseActiveItem"
         }
     },
 
@@ -350,7 +352,6 @@
     {
         "context": "(VimControl && !menu) || !Editor",
         "bindings": {
-
             "ctrl-d d": "workspace::ToggleLeftDock",
             "ctrl-d ctrl-d": "workspace::ToggleLeftDock",
             "ctrl-d h": "workspace::ToggleBottomDock",
@@ -369,7 +370,7 @@
             "ctrl-d ctrl-o": "outline_panel::ToggleFocus",
 
             "ctrl-d p": "project_panel::ToggleFocus",
-            "ctrl-d ctrl-p": "project_panel::ToggleFocus",
+            "ctrl-d ctrl-p": "project_panel::ToggleFocus"
         }
     },
     {
