@@ -7,6 +7,7 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+    "$schema": "zed://schemas/settings",
     "always_treat_brackets_as_autoclosed": true,
     "format_on_save": "on",
     "search": {
